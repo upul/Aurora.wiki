@@ -1,5 +1,5 @@
 ## Welcome to the Aurora wiki!
-``python
+```python
 optimizer = SGD(cost, params=[W, b], lr=lr)
 for i in range(n_epoch):
     cost_now = optimizer.step(feed_dict={X: x_data, y: y_data})
@@ -9,4 +9,4 @@ for i in range(n_epoch):
 
 executor = ad.Executor([W, b])
 W_val, b_val = executor.run(feed_dict={})
-``
+```
