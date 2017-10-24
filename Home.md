@@ -10,3 +10,11 @@ for i in range(n_epoch):
 executor = ad.Executor([W, b])
 W_val, b_val = executor.run(feed_dict={})
 ```
+
+add `export LD_LIBRARY_PATH=/usr/local/cuda/lib64:$LD_LIBRARY_PATH`
+add `export PATH=/usr/local/cuda/bin:$PATH`
+
+add `export PYTHONPATH="${PYTHONPATH}:/path/to/assignment2/python"`
+go to `cuda` folder and run the `make` command.
+
+Next, go test folder and run `nosetests -v tests/test_gpu_op.py` 
